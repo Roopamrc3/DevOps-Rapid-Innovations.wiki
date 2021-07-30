@@ -1,0 +1,1 @@
+2. to add docker registry in kubernetes  http://docs.heptio.com/content/private-registries/pr-docker-hub.html
